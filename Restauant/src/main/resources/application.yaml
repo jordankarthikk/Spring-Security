@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: Restauant
+
+server:
+  port : 4444
